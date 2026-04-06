@@ -1,0 +1,492 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>O'PEN - 클론 코딩</title>
+
+    <!--  -->
+
+    <!--  -->
+
+    <!-- Link Swiper's CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <!-- css -->
+    <link rel="stylesheet" href="css/swiper.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <!--  -->
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <!-- js -->
+    <script src="js/script.js" defer></script>
+    <!-- font awesome -->
+    <script src="https://kit.fontawesome.com/c90d92266a.js" crossorigin="anonymous"></script>
+  </head>
+  <body>
+    <div class="container">
+      <!-- header -->
+      <header class="header">
+        <!-- width : 1360 px-20 -->
+        <div class="inner">
+          <!--  -->
+          <div class="header-top">
+            <!--  -->
+            <ul>
+              <li><a href="#">제작사 회원가입</a></li>
+            </ul>
+            <!--  -->
+            <ul>
+              <li><a href="#">로그인</a></li>
+              <li><a href="#">회원가입</a></li>
+            </ul>
+            <!--  -->
+          </div>
+          <!--  -->
+          <div class="header-bottom">
+            <div class="logo">
+              <a href="#">
+                <img src="assets/images/headerPC.png" alt="logo-img" />
+              </a>
+            </div>
+            <!--  -->
+            <nav class="nav">
+              <!--  -->
+              <!-- 메인 메뉴 -->
+              <ul class="main-menu">
+                <!--  -->
+                <li>
+                  <a href="#">O'PEN is</a>
+                </li>
+                <!--  -->
+                <li>
+                  <a href="#" data-menu="discover">
+                    창작자 발굴
+                    <i class="fa-solid fa-chevron-down"></i>
+                  </a>
+                </li>
+                <!--  -->
+                <li>
+                  <a href="#" data-menu="support">
+                    창작자 지원
+                    <i class="fa-solid fa-chevron-down"></i>
+                  </a>
+                </li>
+                <!--  -->
+                <li>
+                  <a href="#" data-menu="openfolio">
+                    오펜폴리오
+                    <i class="fa-solid fa-chevron-down"></i>
+                  </a>
+                </li>
+                <!--  -->
+                <li>
+                  <a href="#" data-menu="opening">
+                    O'PENing
+                    <i class="fa-solid fa-chevron-down"></i>
+                  </a>
+                </li>
+                <!--  -->
+                <li>
+                  <a href="#" data-menu="news">
+                    오펜소식
+                    <i class="fa-solid fa-chevron-down"></i>
+                  </a>
+                </li>
+                <!--  -->
+                <li>
+                  <a href="#" data-menu="bizmatching">
+                    비즈매칭
+                    <i class="fa-solid fa-chevron-down"></i>
+                  </a>
+                </li>
+                <!--  -->
+              </ul>
+              <!--  -->
+              <!-- 메가 메뉴 -->
+              <div class="mega-menu">
+                <!--  -->
+                <button class="mega-close-btn">
+                  <i class="fa-solid fa-xmark"></i>
+                </button>
+                <!-- 창작자 발굴 -->
+                <div class="mega-content active" id="discover">
+                  <div class="mega-inner">
+                    <h2>창작자 발굴</h2>
+                  </div>
+                  <ul class="mage-grid">
+                    <li><a href="#">모집요강</a></li>
+                    <li><a href="#">공모전 지원하기</a></li>
+                  </ul>
+                </div>
+                <!-- 창작자 지원 -->
+                <div class="mega-content" id="support">
+                  <div class="mega-inner">
+                    <h2>창작자 지원</h2>
+                  </div>
+                  <ul class="mage-grid">
+                    <li><a href="#">프로그램</a></li>
+                    <li><a href="#">창작공간</a></li>
+                  </ul>
+                </div>
+                <!-- 오펜폴리오 -->
+                <div class="mega-content" id="openfolio">
+                  <div class="mega-inner">
+                    <h2>오펜폴리오</h2>
+                  </div>
+                  <ul class="mage-grid">
+                    <li><a href="#">주요성과</a></li>
+                    <li><a href="#">작품리스트</a></li>
+                    <li><a href="#">드라마 작품집</a></li>
+                  </ul>
+                </div>
+                <!-- O'PENing -->
+                <div class="mega-content" id="opening">
+                  <div class="mega-inner">
+                    <h2>O'PENing</h2>
+                  </div>
+                  <ul class="mage-grid">
+                    <li><a href="#">2024</a></li>
+                    <li><a href="#">2023</a></li>
+                    <li><a href="#">2022</a></li>
+                    <li><a href="#">2021</a></li>
+                    <li><a href="#">2020</a></li>
+                    <li><a href="#">2019</a></li>
+                    <li><a href="#">2018</a></li>
+                  </ul>
+                </div>
+                <!-- 오펜소식 -->
+                <div class="mega-content" id="news">
+                  <div class="mega-inner">
+                    <h2>오펜소식</h2>
+                  </div>
+                  <ul class="mage-grid">
+                    <li><a href="#">공지사항</a></li>
+                    <li><a href="#">뉴스룸</a></li>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">1:1 문의</a></li>
+                  </ul>
+                </div>
+                <!-- 비즈매칭 -->
+                <div class="mega-content" id="bizmatching">
+                  <div class="mega-inner">
+                    <h2>비즈매칭</h2>
+                  </div>
+                  <ul class="mage-grid">
+                    <li><a href="#">CCG 비즈매칭(제작사)</a></li>
+                    <li><a href="#">CCG 라운지(CCG작가)</a></li>
+                  </ul>
+                </div>
+                <!--  -->
+              </div>
+              <!--  -->
+            </nav>
+          </div>
+          <!--  -->
+        </div>
+      </header>
+      <!-- hero -->
+      <section class="hero-section">
+        <!-- swiper -->
+        <div class="swiper sw-hero">
+          <div class="swiper-wrapper">
+            <!--  -->
+            <div class="swiper-slide">
+              <img src="assets/images/PC빅배너Astory.jpg" alt="baener-1" />
+            </div>
+            <!--  -->
+            <div class="swiper-slide">
+              <img src="assets/images/PC빅배너Amucic.jpg" alt="baener-2" />
+            </div>
+            <!--  -->
+            <div class="swiper-slide">
+              <img src="assets/images/26작곡가공모전PC배너해상도150ppi.jpg" alt="baener-3" />
+            </div>
+            <!--  -->
+          </div>
+          <!--  -->
+          <div class="swiper-pagination"></div>
+          <div class="prev-btn">
+            <i class="fa-solid fa-chevron-left"></i>
+          </div>
+          <div class="next-btn">
+            <i class="fa-solid fa-chevron-right"></i>
+          </div>
+          <!--  -->
+        </div>
+      </section>
+      <!-- work -->
+      <section class="work-section">
+        <!-- width : 1360 px-20 -->
+        <div class="inner">
+          <h2 class="section-title">오펜 작가 주요 작품</h2>
+          <ul class="tab-menu">
+            <li class="active"><a href="#">스토리</a></li>
+            <li><a href="#">뮤직</a></li>
+          </ul>
+        </div>
+        <!--  -->
+        <div class="card-container">
+          <!--  -->
+          <div class="card">
+            <div class="card-img">
+              <img src="assets/images/maincon01storyimg05.jpg" alt="아무도 없는 숲속에서" />
+            </div>
+            <h3 class="card-title">아무도 없는 숲속에서</h3>
+            <p class="card-name">손호영 작가</p>
+            <p class="card-info">
+              <span>NETFLIX</span>
+              <span>2024</span>
+            </p>
+          </div>
+          <!--  -->
+          <div class="card">
+            <div class="card-img">
+              <img src="assets/images/2024엄마친구아들신하은작가.jfif" alt="엄마친구아들" />
+            </div>
+            <h3 class="card-title">엄마친구아들</h3>
+            <p class="card-name">신하은 작가</p>
+            <p class="card-info">
+              <span>tvN</span>
+              <span>2024</span>
+            </p>
+          </div>
+          <!--  -->
+          <div class="card">
+            <div class="card-img">
+              <img src="assets/images/2024졸업박경화작가.jfif" alt="졸업" />
+            </div>
+            <h3 class="card-title">졸업</h3>
+            <p class="card-name">박경화 작가</p>
+            <p class="card-info">
+              <span>tvN</span>
+              <span>2024</span>
+            </p>
+          </div>
+          <!--  -->
+          <div class="card">
+            <div class="card-img">
+              <img src="assets/images/maincon01storyimg03.png" alt="슈룹" />
+            </div>
+            <h3 class="card-title">슈룹</h3>
+            <p class="card-name">박바라 작가</p>
+            <p class="card-info">
+              <span>tvN</span>
+              <span>2024</span>
+            </p>
+          </div>
+        </div>
+      </section>
+      <!-- program -->
+      <section class="program-section">
+        <!-- width : 1360 px-20 -->
+        <div class="inner">
+          <div>
+            <span class="badge">프로그램</span>
+          </div>
+          <h2 class="section-title">
+            오펜은 창작자를 <br />
+            통합적으로 지원하며 <br />
+            건강한 콘텐츠 생태계를 <br />
+            선도하고 있습니다.
+          </h2>
+          <a href="#">더보기<i class="fa-solid fa-angle-right"></i></a>
+        </div>
+        <div class="program-img">
+          <img src="assets/images/maincon02img01_1693205725364.png" alt="program-img" />
+        </div>
+      </section>
+      <!-- work list -->
+      <section class="work-list-section">
+        <!-- width : 1360 px-20 -->
+        <div class="inner">
+          <div>
+            <span class="badge">작품리스트</span>
+          </div>
+          <h2 class="section-title">
+            K-콘텐츠의 원동력, 오펜 작가의 <br />
+            크리에이티브를 만나보세요
+          </h2>
+          <a href="#">더보기<i class="fa-solid fa-angle-right"></i></a>
+        </div>
+
+        <!--  -->
+        <!-- Swiper -->
+        <div class="swiper sw-wl">
+          <div class="swiper-wrapper">
+            <!--  -->
+            <div class="swiper-slide">
+              <div class="wl-img">
+                <img src="assets/images/maincon03img01.png" alt="wl-img" />
+              </div>
+            </div>
+            <!--  -->
+            <div class="swiper-slide">
+              <div class="wl-img">
+                <img src="assets/images/maincon03img03.png" alt="wl-img" />
+              </div>
+            </div>
+            <!--  -->
+            <div class="swiper-slide">
+              <div class="wl-img">
+                <img src="assets/images/maincon03img04.png" alt="wl-img" />
+              </div>
+            </div>
+            <!--  -->
+            <div class="swiper-slide">
+              <div class="wl-img">
+                <img src="assets/images/maincon03img05.png" alt="wl-img" />
+              </div>
+            </div>
+            <!--  -->
+            <div class="swiper-slide">
+              <div class="wl-img">
+                <img src="assets/images/maincon03img06.png" alt="wl-img" />
+              </div>
+            </div>
+            <!--  -->
+            <div class="swiper-slide">
+              <div class="wl-img">
+                <img src="assets/images/maincon03img07.png" alt="wl-img" />
+              </div>
+            </div>
+            <!--  -->
+            <div class="swiper-slide">
+              <div class="wl-img">
+                <img src="assets/images/maincon03img08.png" alt="wl-img" />
+              </div>
+            </div>
+            <!--  -->
+            <div class="swiper-slide">
+              <div class="wl-img">
+                <img src="assets/images/maincon03img09.png" alt="wl-img" />
+              </div>
+            </div>
+            <!--  -->
+            <div class="swiper-slide">
+              <div class="wl-img">
+                <img src="assets/images/maincon03img10.png" alt="wl-img" />
+              </div>
+            </div>
+            <!--  -->
+          </div>
+        </div>
+      </section>
+      <!-- fighing -->
+      <section class="fighing-section">
+        <!-- width : 1360 px-20 -->
+        <div class="inner">
+          <h2 class="section-title">오펜은 당신을 응원합니다</h2>
+          <div class="banner-list">
+            <ul>
+              <li class="banner openis">
+                <div class="info">
+                  <div class="badge">O'PEN is</div>
+                  <div class="title">
+                    신인 창작자<br />
+                    발굴ㆍ육성<br />
+                    프로젝트
+                  </div>
+                  <a href="#">더보기<i class="fa-solid fa-angle-right"></i></a>
+                </div>
+              </li>
+              <li class="banner space">
+                <div class="info">
+                  <div class="badge">창작공간</div>
+                  <div class="title">
+                    창작자에게<br />
+                    제공하는<br />
+                    열린 창작 환경
+                  </div>
+                  <a href="#">더보기<i class="fa-solid fa-angle-right"></i></a>
+                </div>
+              </li>
+              <li class="banner newsroom">
+                <div class="info">
+                  <div class="badge">오펜소식</div>
+                  <div class="title">
+                    언론매체에서<br />
+                    바라 본<br />
+                    오펜 이야기
+                  </div>
+                  <a href="#">더보기<i class="fa-solid fa-angle-right"></i></a>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+      <!-- footer -->
+      <footer class="footer">
+        <div class="footer-top">
+          <div class="inner">
+            <div class="link-top">
+              <p>HOME</p>
+            </div>
+            <div class="link-bot">
+              <div class="bot-left">
+                <ul class="link-list">
+                  <li><a href="#">회사소개</a></li>
+                  <li><a href="#">광고/제휴문의</a></li>
+                  <li><a href="#">이용약관</a></li>
+                  <li><a href="#" class="privacy">개인정보 처리방침</a></li>
+                  <li><a href="#">청소년보호정책</a></li>
+                  <li><a href="#">법적고지</a></li>
+                  <li><a href="#">이메일무단수집거부</a></li>
+                </ul>
+              </div>
+              <!--  -->
+              <div class="bot-right">
+                <div class="link-dropdown">
+                  <select class="poc-family">
+                    <option value="" disabled selected>계열사 바로가기</option>
+
+                    <optgroup label="CJ 그룹">
+                      <option value="cj">CJ주식회사</option>
+                    </optgroup>
+
+                    <optgroup label="식품 & 식품 서비스">
+                      <option value="cj-food">CJ제일제당 식품사업부문</option>
+                      <option value="cj-foodville">CJ푸드빌</option>
+                      <option value="cj-freshway">CJ프레시웨이</option>
+                    </optgroup>
+
+                    <optgroup label="생명공학">
+                      <option value="cj-bio">CJ제일제당 BIO사업부문</option>
+                      <option value="cj-feed">CJ Feed & Care</option>
+                    </optgroup>
+                  </select>
+                </div>
+              </div>
+              <!--  -->
+            </div>
+          </div>
+        </div>
+        <!--  -->
+        <div class="footer-bot">
+          <div class="inner">
+            <div class="logo">
+              <a href="#">
+                <img src="assets/images/headerPC.png" alt="logo" />
+              </a>
+            </div>
+            <div class="addr">
+              <ul>
+                <li>(주)씨제이이엔엠 대표이사 : 윤상현</li>
+                <li><a href="#">사업자정보확인</a></li>
+              </ul>
+              <!--  -->
+              <ul>
+                <li>본점 : (06761) 서울시 서초구 과천대로 870-13</li>
+                <li>사업장 : (03926) 서울시 마포구 상암산로 66</li>
+                <li>사업자 등록번호 : 106-81-51510</li>
+                <li>개인정보 보호책임자 : 김지훈</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+    <!--  -->
+  </body>
+</html>
