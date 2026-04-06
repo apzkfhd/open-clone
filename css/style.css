@@ -104,6 +104,7 @@ img {
 }
 .main-menu {
   display: flex;
+  flex-wrap: wrap;
   gap: 32px;
   align-items: center;
 }
@@ -131,6 +132,8 @@ img {
   overflow: hidden;
   z-index: 5;
   background-color: #fff;
+
+  transition: height 0.3s ease;
 }
 .mega-close-btn {
   position: absolute;
@@ -164,6 +167,7 @@ img {
 }
 .mage-grid {
   display: grid;
+  grid-row-gap: 20px;
   padding: 8px 24px 10px;
   font-weight: 500;
   grid-template-columns: repeat(4, 1fr);
@@ -175,7 +179,7 @@ img {
 /* hero-section */
 .hero-section {
   width: 100%;
-  height: 600px;
+  height: 100%;
 }
 .sw-hero {
   width: 100%;
@@ -184,7 +188,10 @@ img {
 .sw-hero img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
+}
+.sw-hero .mb-img {
+  display: none;
 }
 .sw-hero .swiper-pagination {
   position: absolute;
@@ -270,7 +277,7 @@ img {
 /* work-section */
 .work-section {
   width: 100%;
-  /* height: 1035px; */
+  height: 100%;
   padding: 120px 0;
   background: url("../assets/images/maincon01bg.png") center no-repeat;
   background-size: cover;
@@ -303,6 +310,7 @@ img {
 }
 .card-container {
   display: flex;
+  flex-wrap: wrap;
   gap: 24px;
   align-items: center;
   justify-content: center;
@@ -357,7 +365,6 @@ img {
 .program-img {
   position: absolute;
   bottom: 200px;
-  right: -5%;
   z-index: -100;
   width: 100%;
   height: 100%;
@@ -392,6 +399,7 @@ img {
 .sw-wl .swiper-slide {
   height: 400px;
   background: none;
+  margin: 0 12px;
 }
 .wl-img {
   height: 100%;
@@ -401,6 +409,7 @@ img {
 .wl-img img {
   width: 100%;
   height: 100%;
+  object-fit: cover;
 }
 
 /*  fighing-section */
@@ -426,13 +435,13 @@ img {
   overflow: hidden;
 }
 .banner-list .openis {
-  background: url("../assets/images/maincon04img01.png") no-repeat center top / contain;
+  background: url("../assets/images/maincon04img01.png") no-repeat center top / cover;
 }
 .banner-list .space {
-  background: url("../assets/images/maincon04img02.png") no-repeat center top / contain;
+  background: url("../assets/images/maincon04img02.png") no-repeat center top / cover;
 }
 .banner-list .newsroom {
-  background: url("../assets/images/maincon04img03.png") no-repeat center top / contain;
+  background: url("../assets/images/maincon04img03.png") no-repeat center top / cover;
 }
 .banner .info {
   width: 100%;
@@ -484,6 +493,7 @@ img {
 }
 .bot-left .link-list {
   display: flex;
+  flex-wrap: wrap;
   gap: 12px;
 }
 .bot-left .link-list li {
@@ -519,6 +529,7 @@ img {
 }
 .footer-bot .addr ul {
   display: flex;
+  flex-wrap: wrap;
   margin-top: 12px;
 }
 .footer-bot .addr ul li {
@@ -527,4 +538,35 @@ img {
   font-size: 14px;
   line-height: 20px;
   color: rgba(0, 0, 0, 0.6);
+}
+
+@media (max-width: 959px) {
+  .sw-hero .pc-img {
+    display: none;
+  }
+  .sw-hero .mb-img {
+    display: block;
+  }
+  .main-menu {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 0px;
+    align-items: center;
+  }
+  .banner-list ul {
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .banner-list .banner {
+    width: 100%;
+    height: 360px;
+    margin-bottom: 20px;
+    padding: 60px 54px 0 54px;
+  }
+  .banner .info .title {
+    padding-bottom: 20px;
+  }
+  .link-bot {
+    flex-direction: column;
+  }
 }
